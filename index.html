@@ -1,0 +1,369 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Brew Haven Café</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+
+  <header class="header">
+    <nav class="navbar">
+
+      <div class="logo">
+        Brew<span>Haven</span>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#services">Why Us</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-icons">
+        <button id="theme-toggle">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+
+        <div class="menu-toggle" id="menuToggle">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </div>
+
+    </nav>
+  </header>
+
+  <!-- ================= HERO ================= -->
+
+  <section class="hero" id="home">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+      <h1>Fresh Coffee.<br>Warm Moments.</h1>
+
+      <p>
+        Experience handcrafted coffee, delicious desserts,
+        and a cozy atmosphere made for every coffee lover.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#menu" class="btn primary-btn">Explore Menu</a>
+        <a href="#contact" class="btn secondary-btn">Visit Us</a>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+
+  <section class="about section" id="about">
+
+    <div class="section-title">
+      <h2>About Us</h2>
+      <p>More than coffee — it’s an experience.</p>
+    </div>
+
+    <div class="about-container">
+
+      <div class="about-image">
+        <img
+          src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200&auto=format&fit=crop"
+          alt="">
+      </div>
+
+      <div class="about-text">
+        <h3>Your Favorite Neighborhood Café</h3>
+
+        <p>
+          Brew Haven Café is a warm and modern space where
+          coffee lovers gather to relax, work, and create memories.
+        </p>
+
+        <p>
+          We serve premium coffee made from freshly roasted beans,
+          delicious snacks, desserts, and signature beverages crafted
+          with love.
+        </p>
+
+        <div class="stats">
+
+          <div class="stat-box">
+            <h4 class="counter" data-target="5000">0</h4>
+            <p>Happy Customers</p>
+          </div>
+
+          <div class="stat-box">
+            <h4 class="counter" data-target="15">0</h4>
+            <p>Special Coffees</p>
+          </div>
+
+          <div class="stat-box">
+            <h4 class="counter" data-target="8">0</h4>
+            <p>Years Experience</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= MENU ================= -->
+
+  <section class="menu section" id="menu">
+
+    <div class="section-title">
+      <h2>Our Menu</h2>
+      <p>Freshly brewed happiness in every cup.</p>
+    </div>
+
+    <div class="menu-container">
+
+      <div class="menu-card">
+        <img
+          src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=1200&auto=format&fit=crop"
+          alt="">
+        <h3>Cappuccino</h3>
+        <p>Rich espresso blended with creamy milk foam.</p>
+        <span>₹149</span>
+      </div>
+
+      <div class="menu-card">
+        <img
+          src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1200&auto=format&fit=crop"
+          alt="">
+        <h3>Cold Coffee</h3>
+        <p>Refreshing chilled coffee with chocolate flavor.</p>
+        <span>₹179</span>
+      </div>
+
+      <div class="menu-card">
+        <img
+          src="https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=1200&auto=format&fit=crop"
+          alt="">
+        <h3>Chocolate Cake</h3>
+        <p>Soft layered cake topped with rich chocolate.</p>
+        <span>₹199</span>
+      </div>
+
+      <div class="menu-card">
+        <img
+          src="https://images.unsplash.com/photo-1481391032119-d89fee407e44?q=80&w=1200&auto=format&fit=crop"
+          alt="">
+        <h3>Mocha Latte</h3>
+        <p>Perfect blend of espresso and dark chocolate.</p>
+        <span>₹169</span>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= SERVICES ================= -->
+
+  <section class="services section" id="services">
+
+    <div class="section-title">
+      <h2>Why Choose Us</h2>
+      <p>What makes Brew Haven special.</p>
+    </div>
+
+    <div class="services-container">
+
+      <div class="service-card">
+        <i class="fa-solid fa-mug-hot"></i>
+        <h3>Fresh Coffee</h3>
+        <p>Premium beans roasted and brewed daily.</p>
+      </div>
+
+      <div class="service-card">
+        <i class="fa-solid fa-wifi"></i>
+        <h3>Free WiFi</h3>
+        <p>Perfect environment for work and study.</p>
+      </div>
+
+      <div class="service-card">
+        <i class="fa-solid fa-heart"></i>
+        <h3>Cozy Atmosphere</h3>
+        <p>Relax and enjoy a warm café experience.</p>
+      </div>
+
+      <div class="service-card">
+        <i class="fa-solid fa-burger"></i>
+        <h3>Tasty Snacks</h3>
+        <p>Delicious desserts and quick bites available.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= GALLERY ================= -->
+
+  <section class="gallery section" id="gallery">
+
+    <div class="section-title">
+      <h2>Gallery</h2>
+      <p>Take a glimpse into our café.</p>
+    </div>
+
+    <div class="gallery-container">
+
+      <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=1200&auto=format&fit=crop" alt="">
+      <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200&auto=format&fit=crop" alt="">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1200&auto=format&fit=crop" alt="">
+      <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?q=80&w=1200&auto=format&fit=crop" alt="">
+      <img src="https://images.unsplash.com/photo-1523942839745-7848d3b6f661?q=80&w=1200&auto=format&fit=crop" alt="">
+      <img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?q=80&w=1200&auto=format&fit=crop" alt="">
+
+    </div>
+
+  </section>
+
+  <!-- ================= REVIEWS ================= -->
+
+  <section class="reviews section" id="reviews">
+
+    <div class="section-title">
+      <h2>Customer Reviews</h2>
+      <p>What our customers say.</p>
+    </div>
+
+    <div class="reviews-container">
+
+      <div class="review-card">
+        <p>
+          “Absolutely loved the ambience and the coffee quality.
+          One of the best cafés in town!”
+        </p>
+        <h4>- Rahul</h4>
+      </div>
+
+      <div class="review-card">
+        <p>
+          “Perfect place for work and meetings. Amazing cold coffee!”
+        </p>
+        <h4>- Sneha</h4>
+      </div>
+
+      <div class="review-card">
+        <p>
+          “The desserts are delicious and the staff is super friendly.”
+        </p>
+        <h4>- Arjun</h4>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+
+  <section class="contact section" id="contact">
+
+    <div class="section-title">
+      <h2>Contact Us</h2>
+      <p>We’d love to serve you.</p>
+    </div>
+
+    <div class="contact-container">
+
+      <div class="contact-info">
+
+        <div class="info-box">
+          <i class="fa-solid fa-location-dot"></i>
+          <div>
+            <h4>Location</h4>
+            <p>Pulimaddi, Andhra Pradesh</p>
+          </div>
+        </div>
+
+        <div class="info-box">
+          <i class="fa-solid fa-phone"></i>
+          <div>
+            <h4>Phone</h4>
+            <p>+91 98765 43210</p>
+          </div>
+        </div>
+
+        <div class="info-box">
+          <i class="fa-solid fa-clock"></i>
+          <div>
+            <h4>Opening Hours</h4>
+            <p>9:00 AM - 11:00 PM</p>
+          </div>
+        </div>
+
+      </div>
+
+      <form class="contact-form">
+
+        <input type="text" placeholder="Your Name" required>
+
+        <input type="email" placeholder="Your Email" required>
+
+        <textarea rows="5" placeholder="Your Message"></textarea>
+
+        <button type="submit" class="btn primary-btn">
+          Send Message
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+
+  <footer class="footer">
+
+    <h2>Brew Haven Café</h2>
+
+    <p>
+      Crafted with passion & coffee ☕
+    </p>
+
+    <div class="social-icons">
+      <i class="fa-brands fa-instagram"></i>
+      <i class="fa-brands fa-facebook"></i>
+      <i class="fa-brands fa-x-twitter"></i>
+    </div>
+
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>
